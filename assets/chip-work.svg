@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="28" viewBox="0 0 128 28" role="img" aria-label="Work with me">
+  <rect x="0.75" y="0.75" width="126.5" height="26.5" rx="6" fill="#142535" stroke="#2e4556" stroke-width="1.2"/>
+  <g fill="none" transform="translate(4 3.5)"><rect x="7" y="8" width="11" height="8" rx="1.6" stroke="#9cb0bf" stroke-width="1.5"/><path d="M10.2 8V6.7c0-.7.5-1.2 1.2-1.2h2.2c.7 0 1.2.5 1.2 1.2V8" stroke="#9cb0bf" stroke-width="1.4"/></g>
+  <text x="29" y="18.5" fill="#e2e9ec" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="600">Work with me</text>
+</svg>

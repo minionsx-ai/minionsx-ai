@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="24" viewBox="0 0 130 24" role="img" aria-label="Git Worktrees">
+  <rect x="0.6" y="0.6" width="128.8" height="22.8" rx="5" fill="#142535" stroke="#2e4556" stroke-width="1.1"/>
+  <g fill="none" stroke="#b7e6cd" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(8 4)"><circle cx="4.5" cy="4.2" r="1.6"/><circle cx="11.5" cy="4.2" r="1.6"/><circle cx="4.5" cy="11.8" r="1.6"/><path d="M4.5 5.8v4.4M11.5 5.8c0 2.5-2.5 2.6-7 2.6"/></g>
+  <text x="27" y="15.8" fill="#e2e9ec" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Git Worktrees</text>
+</svg>

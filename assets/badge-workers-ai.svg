@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="24" viewBox="0 0 108 24" role="img" aria-label="Workers AI">
+  <rect x="0.6" y="0.6" width="106.8" height="22.8" rx="5" fill="#142535" stroke="#2e4556" stroke-width="1.1"/>
+  <g fill="none" stroke="#b7e6cd" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(8 4)"><path d="M8 2.2v2.2m0 7.2v2.2M2.2 8h2.2m7.2 0h2.2"/><circle cx="8" cy="8" r="2"/></g>
+  <text x="27" y="15.8" fill="#e2e9ec" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">Workers AI</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="24" viewBox="0 0 64 24" role="img" aria-label="k256">
+  <rect x="0.6" y="0.6" width="62.8" height="22.8" rx="5" fill="#142535" stroke="#2e4556" stroke-width="1.1"/>
+  <g fill="none" stroke="#b7e6cd" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(8 4)"><circle cx="5.5" cy="10" r="2.6"/><path d="m7.5 8.2 5.2-5.2m-2.2 0h2.2v2.2"/></g>
+  <text x="27" y="15.8" fill="#e2e9ec" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">k256</text>
+</svg>

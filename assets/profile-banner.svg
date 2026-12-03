@@ -1,25 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
   <title id="title">Hi, I'm Link. Software and Infrastructure Engineer.</title>
-  <desc id="desc">Developer tools, infrastructure, and applied AI. A diagram connects build, operate, and verify.</desc>
-  <rect width="1200" height="340" rx="18" fill="#101d2b"/>
-  <path d="M770 0V340M0 285H1200" stroke="#263645" stroke-width="1"/>
+  <desc id="desc">Rust systems and tooling, cloud infrastructure, and applied AI. Open to roles and technical collaboration. A loop connects Build, Operate, and Verify.</desc>
+  <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="18" fill="#101d2b" stroke="#263645" stroke-width="1.5"/>
+  <path d="M770 1V339M1 285H1199" stroke="#263645" stroke-width="1"/>
   <circle cx="58" cy="57" r="5" fill="#b7e6cd"/>
-  <text x="77" y="63" fill="#b7e6cd" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2">INDEPENDENT BUILDER</text>
+  <text x="77" y="63" fill="#b7e6cd" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="1.8">OPEN TO ROLES &amp; COLLABORATION</text>
   <text x="52" y="143" fill="#f3f1e9" font-family="Arial, Helvetica, sans-serif" font-size="67" font-weight="700" letter-spacing="-2">Hi, I'm Link.</text>
   <text x="56" y="191" fill="#d5dee4" font-family="Arial, Helvetica, sans-serif" font-size="25">Software &amp; Infrastructure Engineer</text>
-  <text x="56" y="238" fill="#9cb0bf" font-family="Arial, Helvetica, sans-serif" font-size="18">Developer tools. Infrastructure. Applied AI.</text>
-  <g fill="none" stroke="#58746f" stroke-width="2">
-    <path d="M900 84H1040V146M1040 198V244H900V110"/>
-    <path d="m1035 139 5 7 5-7M895 117l5-7 5 7"/>
+  <text x="56" y="238" fill="#9cb0bf" font-family="Arial, Helvetica, sans-serif" font-size="18">Rust systems &amp; tooling · Cloud infrastructure · Applied AI</text>
+  <g fill="none" stroke="#58746f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M983 63H1061V118"/>
+    <path d="M1056 111L1061 118L1066 111"/>
+    <path d="M1061 168V223H983"/>
+    <path d="M990 218L983 223L990 228"/>
+    <path d="M909 198V88"/>
+    <path d="M904 95L909 88L914 95"/>
   </g>
   <g font-family="Arial, Helvetica, sans-serif" font-size="18">
-    <rect x="827" y="58" width="146" height="52" rx="9" fill="#1a3040" stroke="#456072"/>
-    <text x="900" y="91" fill="#e2e9ec" text-anchor="middle">Build</text>
-    <rect x="967" y="146" width="146" height="52" rx="9" fill="#1b3a36" stroke="#709e8b"/>
-    <text x="1040" y="179" fill="#c5edd9" text-anchor="middle">Operate</text>
-    <rect x="827" y="218" width="146" height="52" rx="9" fill="#1a3040" stroke="#456072"/>
-    <text x="900" y="251" fill="#e2e9ec" text-anchor="middle">Verify</text>
+    <rect x="835" y="38" width="148" height="50" rx="9" fill="#1a3040" stroke="#456072"/>
+    <text x="909" y="69" fill="#e2e9ec" text-anchor="middle">Build</text>
+    <rect x="987" y="118" width="148" height="50" rx="9" fill="#1b3a36" stroke="#709e8b"/>
+    <text x="1061" y="149" fill="#c5edd9" text-anchor="middle">Operate</text>
+    <rect x="835" y="198" width="148" height="50" rx="9" fill="#1a3040" stroke="#456072"/>
+    <text x="909" y="229" fill="#e2e9ec" text-anchor="middle">Verify</text>
   </g>
-  <text x="56" y="319" fill="#9cb0bf" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="1">MINIONSX-AI</text>
-  <text x="1143" y="319" fill="#9cb0bf" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end">Clear assumptions. Inspectable decisions.</text>
+  <text x="56" y="318" fill="#9cb0bf" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="1">MINIONSX-AI</text>
+  <text x="1144" y="318" fill="#9cb0bf" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="end">Clear assumptions. Inspectable decisions.</text>
 </svg>
