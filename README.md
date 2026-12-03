@@ -1,37 +1,55 @@
-# Hi, I'm Link.
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Hi, I'm Link — Software &amp; Infrastructure Engineer. Developer tools, infrastructure, and applied AI." width="1200">
+</p>
 
-**Software & Infrastructure Engineer · Independent Builder**
+**I build tools that make complex systems easier to build, operate, and verify.**
 
-I build developer tools and backend systems, with a focus on reproducible builds, security, and practical automation.
+My work spans native Rust build environments, blockchain tooling, and AI-assisted automation. I'm interested in the practical details that make software useful: repeatable builds, clear failure modes, and controls that let people understand what the system is doing.
 
-This is my main GitHub account for current projects. My earlier work lives at [messagebox-link](https://github.com/messagebox-link).
+[Explore my projects](#selected-work) · [My engineering approach](#how-i-work) · [Earlier work](https://github.com/messagebox-link)
 
-## Selected projects
+## Selected work
 
-### [Statix](https://github.com/minionsx-ai/Statix)
+### [Statix](https://github.com/minionsx-ai/Statix) — Untangling native Rust builds
 
-A Docker build environment for Rust projects that need static Linux binaries with native C/C++ dependencies. It brings the musl toolchain and native libraries into one environment, with build and runtime validation fixtures.
+Shipping a static Rust binary gets harder when C/C++ libraries enter the picture. Statix brings a musl toolchain and native dependencies into a repeatable Docker build environment.
 
-**Rust · Docker · musl · Build tooling**  
-Early public tooling, with a v0.1.0 source release. [Validation notes](https://github.com/minionsx-ai/Statix/blob/main/docs/VALIDATION.md).
+- **Engineering focus:** toolchain consistency, static linking, and runtime verification.
+- **Evidence:** published validation notes and a v0.1.0 source release. Currently early public tooling.
 
-### [ChatSieve](https://github.com/minionsx-ai/ChatSieve)
+`Rust` `Docker` `musl` `C/C++ toolchains`
 
-A self-hosted Telegram moderation bot that combines deterministic rules with AI-assisted review. Built on Cloudflare Workers, with dry-run mode and optional D1 audit logs so operators can inspect decisions before enabling enforcement.
+[Source & quick start](https://github.com/minionsx-ai/Statix) · [Validation](https://github.com/minionsx-ai/Statix/blob/main/docs/VALIDATION.md)
 
-**TypeScript · Cloudflare Workers · Workers AI · D1**  
-Early MVP. [Architecture](https://github.com/minionsx-ai/ChatSieve/blob/main/docs/ARCHITECTURE.md) · [Self-hosting](https://github.com/minionsx-ai/ChatSieve/blob/main/docs/SELF_HOSTING.md).
+### [ChatSieve](https://github.com/minionsx-ai/ChatSieve) — Moderation with operator control
 
-## Engineering interests
+Community moderation needs both automation and oversight. ChatSieve combines deterministic rules with AI-assisted review in a self-hosted Telegram bot, with dry-run mode and optional audit logs.
 
-- **Infrastructure:** reproducible build environments, backend services, and operational tooling.
-- **Security:** blockchain infrastructure and systems whose decisions can be inspected and audited.
-- **AI engineering:** exploring agent orchestration, independent review, and verifiable software delivery.
+- **Engineering focus:** selective AI use, inspectable decisions, and operator-controlled enforcement.
+- **Evidence:** public source, architecture, and deployment guides. Currently an early MVP.
 
-I value clear assumptions, observable behavior, and results that can be checked.
+`TypeScript` `Cloudflare Workers` `Workers AI` `D1`
 
-## Earlier work
+[Source & setup](https://github.com/minionsx-ai/ChatSieve) · [Architecture](https://github.com/minionsx-ai/ChatSieve/blob/main/docs/ARCHITECTURE.md) · [Self-hosting](https://github.com/minionsx-ai/ChatSieve/blob/main/docs/SELF_HOSTING.md)
 
-[Wall-Echain](https://github.com/messagebox-link/Wall-Echain) — a Rust library for querying Ethereum blocks, transactions, and block height through JSON-RPC.
+## How I work
 
-More historical projects: [messagebox-link](https://github.com/messagebox-link).
+**Start with the failure mode.** Understand where builds, workflows, or operations become fragile.
+
+**Make the result checkable.** Use repeatable environments, validation fixtures, and observable decisions.
+
+**Keep operators in control.** Make automation understandable and give people a way to inspect it before enabling enforcement.
+
+I'm also exploring **agent orchestration and independent review**: how to turn AI-assisted development into software delivery with verifiable results.
+
+## Let's build something useful
+
+I'm interested in **engineering roles, technical partnerships, and open-source collaboration** around developer tools, infrastructure, and practical AI automation.
+
+**Have a build, infrastructure, or automation problem to work through?** Tell me about the workflow, constraints, and what a useful result would look like: **[link@messagebox.link](mailto:link@messagebox.link)**.
+
+For project questions or contributions, start with an issue in [Statix](https://github.com/minionsx-ai/Statix/issues) or [ChatSieve](https://github.com/minionsx-ai/ChatSieve/issues).
+
+---
+
+Earlier work: [Wall-Echain](https://github.com/messagebox-link/Wall-Echain), a Rust library for Ethereum JSON-RPC queries. Historical projects remain at [messagebox-link](https://github.com/messagebox-link); this account is my main home for current work.
