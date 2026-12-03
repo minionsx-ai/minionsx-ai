@@ -6,7 +6,7 @@
 
 My work spans native Rust build environments, blockchain tooling, and AI-assisted automation. I'm interested in the practical details that make software useful: repeatable builds, clear failure modes, and controls that let people understand what the system is doing.
 
-[Explore my projects](#selected-work) · [My engineering approach](#how-i-work) · [Earlier work](https://github.com/messagebox-link)
+[Explore my projects](#selected-work) · [Engineering opportunities](#engineering-opportunities) · [Get in touch](mailto:link@messagebox.link)
 
 ## Selected work
 
@@ -42,9 +42,19 @@ Community moderation needs both automation and oversight. ChatSieve combines det
 
 I'm also exploring **agent orchestration and independent review**: how to turn AI-assisted development into software delivery with verifiable results.
 
-## Let's build something useful
+## Engineering opportunities
 
-I'm interested in **engineering roles, technical partnerships, and open-source collaboration** around developer tools, infrastructure, and practical AI automation.
+I'm open to conversations about **software and infrastructure engineering roles**, especially in:
+
+- **Backend & infrastructure** — services, blockchain tooling, and operational systems.
+- **Rust & developer tooling** — build environments, native dependencies, and reproducible workflows.
+- **Applied AI engineering** — automation with operator controls, evaluation, and verifiable results.
+
+If you're hiring, I'd like to hear about the team, the engineering problems, and the scope of the role: **[link@messagebox.link](mailto:link@messagebox.link)**.
+
+## Collaboration & project work
+
+I'm also interested in technical partnerships and open-source collaboration.
 
 **Have a build, infrastructure, or automation problem to work through?** Tell me about the workflow, constraints, and what a useful result would look like: **[link@messagebox.link](mailto:link@messagebox.link)**.
 
